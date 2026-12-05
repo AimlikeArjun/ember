@@ -1,0 +1,68 @@
+:root {
+  /* Deep Obsidian & Roasted Espresso Palette */
+  --bg-obsidian: #070606;
+  --bg-base: #0c0908;
+  --bg-espresso: #15100c;
+  --bg-espresso-elevated: #1e1610;
+  --bg-umber: #2a1e15;
+  --bg-umber-hover: #36261a;
+
+  /* Ember Orange & Burnished Gold Accents */
+  --ember: #f26419;
+  --ember-bright: #ff7a33;
+  --ember-deep: #c94a0a;
+  --ember-soft: rgba(242, 100, 25, 0.14);
+
+  --gold: #f2b84b;
+  --gold-bright: #fad17a;
+  --gold-muted: #c28e34;
+  --gold-soft: rgba(242, 184, 75, 0.13);
+
+  /* Crisp Warm Ivory White Typography */
+  --ivory: #faf6f0;
+  --ivory-soft: #ded5ca;
+  --ivory-muted: #9a8e82;
+  --ivory-dim: #695f56;
+
+  /* Semantic Status (kept within warm editorial harmony) */
+  --veg-dot: #c9a84c;
+  --nonveg-dot: #e0522b;
+  --success: #e0b458;
+  --danger: #e25536;
+
+  /* Hairlines & Surfaces */
+  --border-subtle: rgba(250, 246, 240, 0.075);
+  --border-warm: rgba(242, 184, 75, 0.16);
+  --border-strong: rgba(250, 246, 240, 0.14);
+  --specular-top: inset 0 1px 0 rgba(255, 226, 184, 0.06);
+
+  /* Invoice Paper */
+  --paper-bg: #faf7f2;
+  --paper-ink: #18120e;
+  --paper-muted: #65594f;
+  --paper-rule: rgba(24, 18, 14, 0.12);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+  --dur-slow: 540ms;
+
+  /* Elevation */
+  --shadow-card: 0 18px 44px -18px rgba(0, 0, 0, 0.78);
+  --shadow-float: 0 28px 70px -20px rgba(0, 0, 0, 0.88);
+  --shadow-ember: 0 12px 34px -10px rgba(242, 100, 25, 0.42);
+}

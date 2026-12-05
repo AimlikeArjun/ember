@@ -1,0 +1,11 @@
+node_modules/
+web/dist/
+web/dist-standalone/
+web/.vite/
+cpp/bin/
+cpp/data/*.dat
+cpp/data/*.csv
+cpp/data/invoices/*.txt
+cpp/data/reports/*.csv
+.DS_Store
+*.log
